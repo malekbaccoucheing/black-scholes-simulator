@@ -56,7 +56,7 @@ $$C_0 = e^{-rT} \int_{-d_2}^{\infty} \left(S_0 e^{(r - \frac{1}{2}\sigma^2)T + \
 
 ### Evaluating $I_2$
 
-By symmetry of the standard normal distribution ($\mathbb{P}(Z > -d_2) = \mathbb{P}(Z < d_2) = N(d_2)$):
+By symmetry of the standard normal distribution ($\mathbb{P}(Z > -d_2) = \mathbb{P}(Z < d_2) = N(d_2)$, where $N(\cdot)$ denotes the standard normal cumulative distribution function):
 
 $$I_2 = K e^{-rT} \int_{-d_2}^{\infty} \phi(z) \, dz = K e^{-rT} N(d_2)$$
 
