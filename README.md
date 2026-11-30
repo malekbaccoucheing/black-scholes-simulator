@@ -14,6 +14,8 @@ A Python implementation of the **Black-Scholes-Merton** model for pricing Europe
 
 ## Mathematical Background
 
+> **Mathematical Derivation:** A step-by-step derivation using Itô's Lemma, martingale pricing, Put-Call Parity, and partial derivatives for the Greeks is available in [docs/derivation.md](docs/derivation.md).
+
 ### 1. Black-Scholes-Merton Formula
 
 For a non-dividend-paying underlying asset with spot price $S$, strike price $K$, time to maturity $T$ (in years), risk-free rate $r$, and annualized volatility $\sigma$:
@@ -62,6 +64,8 @@ Running the script generates `convergence.png`, showing how the Monte Carlo esti
 
 ```text
 black-scholes-simulator/
+├── docs/
+│   └── derivation.md   # Step-by-step mathematical derivation
 ├── black_scholes.py    # Core pricing, Greeks, Monte Carlo, and plotting
 ├── requirements.txt    # Python dependencies
 ├── convergence.png     # Generated convergence plot
